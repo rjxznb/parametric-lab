@@ -1,0 +1,1238 @@
+{
+  "parametric": [
+    {
+      "id": "1778174",
+      "typeId": "203a",
+      "typeName": "L型卡座",
+      "name": "TA_L型卡座_02",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810809818112026-6-10-16-43-01-solution-patched.json"
+    },
+    {
+      "id": "1805887",
+      "typeId": "206b",
+      "typeName": "岛台",
+      "name": "TA_岛台01",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810809243352026-6-10-16-42-04-solution-patched.json"
+    },
+    {
+      "id": "2248449",
+      "typeId": "20c9",
+      "typeName": "电视柜",
+      "name": "TA_电视柜_奶油_仅柜子",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810806101522026-6-10-16-36-49-solution-patched.json"
+    },
+    {
+      "id": "1807501",
+      "typeId": "20cb",
+      "typeName": "衣柜",
+      "name": "TA_衣柜_1213",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810808994232026-6-10-16-41-39-solution-patched.json"
+    },
+    {
+      "id": "1810110",
+      "typeId": "20d8",
+      "typeName": "换鞋柜",
+      "name": "TA_换鞋柜_1215",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810808943372026-6-10-16-41-34-solution-patched.json"
+    },
+    {
+      "id": "1851395",
+      "typeId": "2004",
+      "typeName": "榻榻米",
+      "name": "榻榻米",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810808748752026-6-10-16-41-14-solution-patched.json"
+    },
+    {
+      "id": "2406731",
+      "typeId": "225c",
+      "typeName": "弧形淋浴房",
+      "name": "弧形淋浴房_平开门",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810787453742026-6-10-16-05-45-solution-patched.json"
+    },
+    {
+      "id": "2406727",
+      "typeId": "225d",
+      "typeName": "一字淋浴房",
+      "name": "方形淋浴房_一字型推拉门_01",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810789052562026-6-10-16-08-24-solution-patched.json"
+    },
+    {
+      "id": "2406734",
+      "typeId": "225e",
+      "typeName": "切型淋浴房",
+      "name": "钻石型淋浴房_平开门",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810787378272026-6-10-16-05-37-solution-patched.json"
+    },
+    {
+      "id": "932077",
+      "typeId": "20d900",
+      "typeName": "拐角柜-钻石形",
+      "name": "TA_转角衣柜_9_9_01",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810830591752026-6-10-17-17-38-solution-patched.json"
+    },
+    {
+      "id": "932078",
+      "typeId": "20da",
+      "typeName": "开放格",
+      "name": "TA_万能开放格_01",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810830502332026-6-10-17-17-30-solution-patched.json"
+    },
+    {
+      "id": "932072",
+      "typeId": "20db00",
+      "typeName": "半储物柜-开门柜",
+      "name": "TA_半储物柜__五列_01",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810830835542026-6-10-17-18-03-solution-patched.json"
+    },
+    {
+      "id": "1821838",
+      "typeId": "20db01",
+      "typeName": "半储物柜-斗柜",
+      "name": "TA_半储物柜(带斗)_1229",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810808819002026-6-10-16-41-21-solution-patched.json"
+    },
+    {
+      "id": "1851117",
+      "typeId": "20db02",
+      "typeName": "半储物柜-开放格",
+      "name": "TA_开放格_0124",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810808757232026-6-10-16-41-15-solution-patched.json"
+    },
+    {
+      "id": "932071",
+      "typeId": "20dc00",
+      "typeName": "[下架]全储物柜",
+      "name": "TA_全储物柜__五列_01",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810830957842026-6-10-17-18-15-solution-patched.json"
+    },
+    {
+      "id": "1964224",
+      "typeId": "20dd",
+      "typeName": "电视背景柜",
+      "name": "TA_电视柜_奶油",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810808440702026-6-10-16-40-43-solution-patched.json"
+    },
+    {
+      "id": "1805839",
+      "typeId": "203d",
+      "typeName": "酒柜",
+      "name": "TA_酒柜_1207",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810809228292026-6-10-16-42-02-solution-patched.json"
+    },
+    {
+      "id": "1807209",
+      "typeId": "203e",
+      "typeName": "书柜",
+      "name": "TA_书柜_1212",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810809057652026-6-10-16-41-45-solution-patched.json"
+    },
+    {
+      "id": "995188",
+      "typeId": "2040",
+      "typeName": "圆水槽1_地柜",
+      "name": "水槽柜_单盆_圆",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810827168792026-6-10-17-11-56-solution-patched.json"
+    },
+    {
+      "id": "995189",
+      "typeId": "2041",
+      "typeName": "[下架]方水槽柜",
+      "name": "水槽柜_单盆_方",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810827197842026-6-10-17-11-59-solution-patched.json"
+    },
+    {
+      "id": "862000",
+      "typeId": "2042",
+      "typeName": "双开门地柜1",
+      "name": "单抽+对开门地柜（星之家）",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810837049632026-6-10-17-28-24-solution-patched.json"
+    },
+    {
+      "id": "862008",
+      "typeId": "2043",
+      "typeName": "双开门吊柜1",
+      "name": "对开门吊柜（星之家）",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810837258502026-6-10-17-28-45-solution-patched.json"
+    },
+    {
+      "id": "1966020",
+      "typeId": "20de",
+      "typeName": "背景墙",
+      "name": "TA_背景墙_奶油",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810808377422026-6-10-16-40-37-solution-patched.json"
+    },
+    {
+      "id": "2406730",
+      "typeId": "226b",
+      "typeName": "L型淋浴房",
+      "name": "方形淋浴房_L型平开门",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810787710072026-6-10-16-06-10-solution-patched.json"
+    },
+    {
+      "id": "1295153",
+      "typeId": "226b00",
+      "typeName": "L型淋浴房-门在左",
+      "name": "TA_L型淋浴房",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810823878502026-6-10-17-06-27-solution-patched.json"
+    },
+    {
+      "id": "2339307",
+      "typeId": "2076",
+      "typeName": "麻将桌",
+      "name": "麻将桌组合",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810803556772026-6-10-16-32-35-solution-patched.json"
+    },
+    {
+      "id": "1778561",
+      "typeId": "20cf02",
+      "typeName": "方浴室柜2",
+      "name": "TA_单方槽浴室柜_01",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810809556752026-6-10-16-42-35-solution-patched.json"
+    },
+    {
+      "id": "1778785",
+      "typeId": "20d1",
+      "typeName": "双方浴室柜",
+      "name": "TA_双方槽浴室柜_01",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810809419972026-6-10-16-42-21-solution-patched.json"
+    },
+    {
+      "id": "1778946",
+      "typeId": "20d002",
+      "typeName": "圆浴室柜2",
+      "name": "TA_单圆槽浴室柜_01",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810809359212026-6-10-16-42-15-solution-patched.json"
+    },
+    {
+      "id": "1778947",
+      "typeId": "20d2",
+      "typeName": "双圆浴室柜",
+      "name": "TA_双圆槽浴室柜_01",
+      "url": "https://file.ljcdn.com/bim-oss/20260715/17841076320842026-7-15-17-27-11-solution.json"
+    },
+    {
+      "id": "1099159",
+      "typeId": "20e1",
+      "typeName": "上下洗烘柜",
+      "name": "TA_洗衣机烘干机柜_02",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810825232222026-6-10-17-08-43-solution-patched.json"
+    },
+    {
+      "id": "1777855",
+      "typeId": "20e2",
+      "typeName": "左右洗烘柜",
+      "name": "TA_左右洗烘一体柜_01",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810811191442026-6-10-16-45-18-solution-patched.json"
+    },
+    {
+      "id": "1777858",
+      "typeId": "20e3",
+      "typeName": "单机洗衣柜",
+      "name": "TA_洗衣柜 (单机)_01",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810810968502026-6-10-16-44-56-solution-patched.json"
+    },
+    {
+      "id": "1777859",
+      "typeId": "20e4",
+      "typeName": "双机洗衣柜",
+      "name": "TA_洗衣柜 (双机)_01",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810810667222026-6-10-16-44-26-solution-patched.json"
+    },
+    {
+      "id": "1777857",
+      "typeId": "20e5",
+      "typeName": "洗衣柜",
+      "name": "TA_洗衣柜(无机位)_01",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810811182192026-6-10-16-45-18-solution-patched.json"
+    },
+    {
+      "id": "1777856",
+      "typeId": "20e6",
+      "typeName": "冰箱柜",
+      "name": "TA_嵌入式冰箱柜_01_250214",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810805963332026-6-10-16-36-36-solution-patched.json"
+    },
+    {
+      "id": "1805857",
+      "typeId": "20f1",
+      "typeName": "U型衣柜",
+      "name": "TA_U型衣柜_01",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810809158042026-6-10-16-41-55-solution-patched.json"
+    },
+    {
+      "id": "1806299",
+      "typeId": "206b02",
+      "typeName": "岛台2",
+      "name": "TA_岛台02",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810809087872026-6-10-16-41-48-solution-patched.json"
+    },
+    {
+      "id": "1807468",
+      "typeId": "206b03",
+      "typeName": "岛台3",
+      "name": "TA_岛台03",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810809048942026-6-10-16-41-44-solution-patched.json"
+    },
+    {
+      "id": "1807279",
+      "typeId": "2276",
+      "typeName": "马桶水箱",
+      "name": "TA_马桶水箱_01",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810809040872026-6-10-16-41-43-solution-patched.json"
+    },
+    {
+      "id": "1813009",
+      "typeId": "20d700",
+      "typeName": "拐角柜",
+      "name": "TA_转角柜_1222",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810808861082026-6-10-16-41-25-solution-patched.json"
+    },
+    {
+      "id": "1813197",
+      "typeId": "20d701",
+      "typeName": "拐角柜",
+      "name": "TA_转角柜_1222(朝外)",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810808852902026-6-10-16-41-25-solution-patched.json"
+    },
+    {
+      "id": "1810841",
+      "typeId": "20f002",
+      "typeName": "L型衣柜",
+      "name": "TA_转角衣柜_反向",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810808923582026-6-10-16-41-32-solution-patched.json"
+    },
+    {
+      "id": "1843210",
+      "typeId": "20f200",
+      "typeName": "吊柜",
+      "name": "TA_吊柜_0116",
+      "url": "https://file.ljcdn.com/bim-oss/20260717/17842690638032026-7-17-14-17-41-solution.json"
+    },
+    {
+      "id": "832511",
+      "typeId": "2045",
+      "typeName": "[下架]灶具柜",
+      "name": "灶具柜1",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810843026942026-6-10-17-38-22-solution-patched.json"
+    },
+    {
+      "id": "1807934",
+      "typeId": "203g",
+      "typeName": "餐边柜",
+      "name": "TA_餐边柜_1214",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810808953792026-6-10-16-41-35-solution-patched.json"
+    },
+    {
+      "id": "1807188",
+      "typeId": "2046",
+      "typeName": "[下架]方水槽柜（多盆）",
+      "name": "TA_水槽柜_单盆可调",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810809236382026-6-10-16-42-03-solution-patched.json"
+    },
+    {
+      "id": "1804318",
+      "typeId": "2047",
+      "typeName": "洗衣机柜",
+      "name": "TA_厨房洗衣机地柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810809251472026-6-10-16-42-04-solution-patched.json"
+    },
+    {
+      "id": "1858338",
+      "typeId": "2300",
+      "typeName": "直上楼梯",
+      "name": "楼梯_A",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810808718582026-6-10-16-41-11-solution-patched.json"
+    },
+    {
+      "id": "1861613",
+      "typeId": "2301",
+      "typeName": "平行楼梯",
+      "name": "楼梯_B2",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810806513122026-6-10-16-37-31-solution-patched.json"
+    },
+    {
+      "id": "1861614",
+      "typeId": "2302",
+      "typeName": "折行楼梯",
+      "name": "楼梯_C",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810808676692026-6-10-16-41-07-solution-patched.json"
+    },
+    {
+      "id": "1851118",
+      "typeId": "2009",
+      "typeName": "榻榻米台阶",
+      "name": "台阶",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810808765862026-6-10-16-41-16-solution-patched.json"
+    },
+    {
+      "id": "1876165",
+      "typeId": "20f3",
+      "typeName": "三角柜",
+      "name": "三角柜02",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810808595812026-6-10-16-40-59-solution-patched.json"
+    },
+    {
+      "id": "1881717",
+      "typeId": "20f4",
+      "typeName": "梯形柜",
+      "name": "梯形柜02",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810808546392026-6-10-16-40-54-solution-patched.json"
+    },
+    {
+      "id": "2040122",
+      "typeId": "27d0",
+      "typeName": "矩形占位",
+      "name": "TA_矩形占位",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810808091202026-6-10-16-40-08-solution-patched.json"
+    },
+    {
+      "id": "2040123",
+      "typeId": "27d1",
+      "typeName": "圆形占位",
+      "name": "TA_圆形占位02",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810806433222026-6-10-16-37-23-solution-patched.json"
+    },
+    {
+      "id": "2115754",
+      "typeId": "2080",
+      "typeName": "茶桌",
+      "name": "茶桌_01",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810807613792026-6-10-16-39-21-solution-patched.json"
+    },
+    {
+      "id": "2406732",
+      "typeId": "2257",
+      "typeName": "一字形浴帘",
+      "name": "淋浴房屏_一字浴帘",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810785021922026-6-10-16-01-41-solution-patched.json"
+    },
+    {
+      "id": "2406733",
+      "typeId": "2256",
+      "typeName": "弧形浴帘",
+      "name": "淋浴房屏_弧形浴帘",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810786610782026-6-10-16-04-20-solution-patched.json"
+    },
+    {
+      "id": "2117262",
+      "typeId": "2306",
+      "typeName": "玻璃扶手",
+      "name": "玻璃扶手",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810807509442026-6-10-16-39-10-solution-patched.json"
+    },
+    {
+      "id": "2107938",
+      "typeId": "2190",
+      "typeName": "切角洗衣台",
+      "name": "TA_拐角水槽柜_01",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810807682142026-6-10-16-39-28-solution-patched.json"
+    },
+    {
+      "id": "2406729",
+      "typeId": "2278",
+      "typeName": "一字淋浴房3",
+      "name": "方形淋浴房_一字型平开门",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810787817152026-6-10-16-06-21-solution-patched.json"
+    },
+    {
+      "id": "2119388",
+      "typeId": "20f201",
+      "typeName": "吊柜_悬空储物柜",
+      "name": "TA_顶吊柜_0724",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810807535392026-6-10-16-39-13-solution-patched.json"
+    },
+    {
+      "id": "2119387",
+      "typeId": "20f202",
+      "typeName": "吊柜_悬空抽屉柜",
+      "name": "TA_电视吊柜_0723",
+      "url": "https://file.ljcdn.com/bim-oss/20260706/17833182150672026-7-6-14-10-14-solution.json"
+    },
+    {
+      "id": "2153995",
+      "typeId": "2081",
+      "typeName": "转角书桌",
+      "name": "TA_圆角书桌",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810807455202026-6-10-16-39-05-solution-patched.json"
+    },
+    {
+      "id": "2153998",
+      "typeId": "2307",
+      "typeName": "U型楼梯",
+      "name": "楼梯_D",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810807426122026-6-10-16-39-02-solution-patched.json"
+    },
+    {
+      "id": "987421",
+      "typeId": "1802",
+      "typeName": "暖气片",
+      "name": "暖气_CSH",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810828997372026-6-10-17-14-59-solution-patched.json"
+    },
+    {
+      "id": "2230177",
+      "typeId": "222d",
+      "typeName": "L形窗帘",
+      "name": "TA_飘窗拐角窗帘_01",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810806504472026-6-10-16-37-30-solution-patched.json"
+    },
+    {
+      "id": "2270007",
+      "typeId": "20e7",
+      "typeName": "厨房高柜",
+      "name": "TA_白石桥60_厨房高柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810805954632026-6-10-16-36-35-solution-patched.json"
+    },
+    {
+      "id": "2271745",
+      "typeId": "20e8",
+      "typeName": "洗衣机家政柜",
+      "name": "TA_洗衣机柜_250304",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810805937552026-6-10-16-36-33-solution-patched.json"
+    },
+    {
+      "id": "2289732",
+      "typeId": "20e9",
+      "typeName": "餐边柜带桌",
+      "name": "TA_餐桌嵌入式餐边柜_250326",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810805492582026-6-10-16-35-49-solution-patched.json"
+    },
+    {
+      "id": "2324778",
+      "typeId": "2266up",
+      "typeName": "烟机柜_吊柜",
+      "name": "TA_白石桥60_烟机柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810804173052026-6-10-16-33-37-solution-patched.json"
+    },
+    {
+      "id": "850084",
+      "typeId": "2280up",
+      "typeName": "单开门吊柜",
+      "name": "单开门吊柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810844198432026-6-10-17-40-19-solution-patched.json"
+    },
+    {
+      "id": "850085",
+      "typeId": "2281up",
+      "typeName": "双开门吊柜",
+      "name": "对开门吊柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810844058972026-6-10-17-40-05-solution-patched.json"
+    },
+    {
+      "id": "829573",
+      "typeId": "2280",
+      "typeName": "单开门地柜",
+      "name": "单开门地柜-1",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810844484352026-6-10-17-40-48-solution-patched.json"
+    },
+    {
+      "id": "832504",
+      "typeId": "2281",
+      "typeName": "双开门地柜",
+      "name": "对开门地柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810844467672026-6-10-17-40-46-solution-patched.json"
+    },
+    {
+      "id": "2329038",
+      "typeId": "2912",
+      "typeName": "岛台3",
+      "name": "Z4060-A01岛台",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810803793202026-6-10-16-32-59-solution-patched.json"
+    },
+    {
+      "id": "2344925",
+      "typeId": "291202",
+      "typeName": "异形岛台",
+      "name": "TA _转角倒台",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810803345292026-6-10-16-32-14-solution-patched.json"
+    },
+    {
+      "id": "2344926",
+      "typeId": "2913",
+      "typeName": "吧台2",
+      "name": "TA _弧形倒台",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810803336582026-6-10-16-32-13-solution-patched.json"
+    },
+    {
+      "id": "2344924",
+      "typeId": "291302",
+      "typeName": "异形吧台",
+      "name": "TA _转角弧形倒台",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810803357052026-6-10-16-32-15-solution-patched.json"
+    },
+    {
+      "id": "2378696",
+      "typeId": "291602",
+      "typeName": "转角800库",
+      "name": "X80-L01分段转角800库",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810797500032026-6-10-16-22-29-solution-patched.json"
+    },
+    {
+      "id": "2378697",
+      "typeId": "291602",
+      "typeName": "转角800库",
+      "name": "X80-L02一体转角800库",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810797490632026-6-10-16-22-28-solution-patched.json"
+    },
+    {
+      "id": "2381561",
+      "typeId": "2917",
+      "typeName": "洗衣机柜",
+      "name": "ZJ-A01一字家政柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810795584422026-6-10-16-19-18-solution-patched.json"
+    },
+    {
+      "id": "2328919",
+      "typeId": "2918",
+      "typeName": "功能柜-01-企业库-下架",
+      "name": "G1260-A01落地开放功能柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810803870662026-6-10-16-33-06-solution-patched.json"
+    },
+    {
+      "id": "2328619",
+      "typeId": "2918",
+      "typeName": "功能柜-01-企业库-下架",
+      "name": "G2060-A01双门带顶柜功能柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810803877952026-6-10-16-33-07-solution-patched.json"
+    },
+    {
+      "id": "2337918",
+      "typeId": "2918",
+      "typeName": "功能柜-01-企业库-下架",
+      "name": "G2060-A02单门带顶柜功能柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810803390782026-6-10-16-32-18-solution-patched.json"
+    },
+    {
+      "id": "2337919",
+      "typeId": "2918",
+      "typeName": "功能柜-01-企业库-下架",
+      "name": "Y4060-A01单门长衣衣柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810803910282026-6-10-16-33-10-solution-patched.json"
+    },
+    {
+      "id": "2337920",
+      "typeId": "2918",
+      "typeName": "功能柜-01-企业库-下架",
+      "name": "G2060-A04双门功能柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810803382742026-6-10-16-32-18-solution-patched.json"
+    },
+    {
+      "id": "2329738",
+      "typeId": "2918",
+      "typeName": "功能柜-01-企业库-下架",
+      "name": "G1260-A02纵向开放功能柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810804008412026-6-10-16-33-20-solution-patched.json"
+    },
+    {
+      "id": "2329739",
+      "typeId": "2918",
+      "typeName": "功能柜-01-企业库-下架",
+      "name": "G1260-A03横向开放功能柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810803740342026-6-10-16-32-53-solution-patched.json"
+    },
+    {
+      "id": "2381840",
+      "typeId": "2919",
+      "typeName": "餐边柜",
+      "name": "ZC-A04一字餐边柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810794765462026-6-10-16-17-56-solution-patched.json"
+    },
+    {
+      "id": "2381558",
+      "typeId": "2919",
+      "typeName": "餐边柜",
+      "name": "ZC-A03一字餐边柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810795387062026-6-10-16-18-58-solution-patched.json"
+    },
+    {
+      "id": "2381575",
+      "typeId": "2919",
+      "typeName": "餐边柜",
+      "name": "ZC-A02一字餐边柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810794981932026-6-10-16-18-17-solution-patched.json"
+    },
+    {
+      "id": "2381557",
+      "typeId": "2919",
+      "typeName": "餐边柜",
+      "name": "ZC-A01一字餐边柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810795359832026-6-10-16-18-55-solution-patched.json"
+    },
+    {
+      "id": "2381841",
+      "typeId": "2919",
+      "typeName": "餐边柜",
+      "name": "ZC-A05一字餐边柜_B",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810763388262026-6-10-15-25-38-solution-patched.json"
+    },
+    {
+      "id": "2380909",
+      "typeId": "291902",
+      "typeName": "冰箱柜",
+      "name": "C6070-A01冰箱柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810795802132026-6-10-16-19-39-solution-patched.json"
+    },
+    {
+      "id": "2328959",
+      "typeId": "291a",
+      "typeName": "展示柜",
+      "name": "K2560-E01书架客厅柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810803826202026-6-10-16-33-02-solution-patched.json"
+    },
+    {
+      "id": "2288775",
+      "typeId": "291a",
+      "typeName": "展示柜",
+      "name": "K3560-A01钢琴客厅柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810805795642026-6-10-16-36-19-solution-patched.json"
+    },
+    {
+      "id": "2337922",
+      "typeId": "291a",
+      "typeName": "展示柜",
+      "name": "K2560-E03书架客厅柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810803364992026-6-10-16-32-16-solution-patched.json"
+    },
+    {
+      "id": "2328958",
+      "typeId": "291a",
+      "typeName": "展示柜",
+      "name": "K2040-A01展示客厅柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810803842192026-6-10-16-33-04-solution-patched.json"
+    },
+    {
+      "id": "2385835",
+      "typeId": "291b",
+      "typeName": "衣柜",
+      "name": "ZY-A06一字免拉带侧柜组合衣柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810791659442026-6-10-16-12-45-solution-patched.json"
+    },
+    {
+      "id": "2385834",
+      "typeId": "291b",
+      "typeName": "衣柜",
+      "name": "ZY-E05一字免拉双抽带顶柜组合衣柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810791669852026-6-10-16-12-46-solution-patched.json"
+    },
+    {
+      "id": "2385833",
+      "typeId": "291b",
+      "typeName": "衣柜",
+      "name": "ZY-A05一字免拉双抽组合衣柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810791715872026-6-10-16-12-51-solution-patched.json"
+    },
+    {
+      "id": "2385832",
+      "typeId": "291b",
+      "typeName": "衣柜",
+      "name": "ZY-E04一字免拉组合衣柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810791724342026-6-10-16-12-52-solution-patched.json"
+    },
+    {
+      "id": "2385831",
+      "typeId": "291b",
+      "typeName": "衣柜",
+      "name": "ZY-A04一字免拉组合衣柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810791737262026-6-10-16-12-53-solution-patched.json"
+    },
+    {
+      "id": "2378901",
+      "typeId": "291b",
+      "typeName": "衣柜",
+      "name": "ZY-E03一字书桌柜带顶柜组合衣柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810798075942026-6-10-16-23-27-solution-patched.json"
+    },
+    {
+      "id": "2370253",
+      "typeId": "291b",
+      "typeName": "衣柜",
+      "name": "字典组合柜_一字衣柜_TA",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810798887852026-6-10-16-24-48-solution-patched.json"
+    },
+    {
+      "id": "2378900",
+      "typeId": "291b",
+      "typeName": "衣柜",
+      "name": "ZY-E02一字侧边柜带顶柜组合衣柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260703/17830501434272026-7-3-11-42-22-solution.json"
+    },
+    {
+      "id": "2385836",
+      "typeId": "291b",
+      "typeName": "衣柜",
+      "name": "ZY-E06一字免拉带侧柜顶柜组合衣柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810791579372026-6-10-16-12-37-solution-patched.json"
+    },
+    {
+      "id": "2329661",
+      "typeId": "291b02",
+      "typeName": "转角书桌衣柜-01-企业库-下架",
+      "name": "Y4060-L01转角书桌衣柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810803758512026-6-10-16-32-55-solution-patched.json"
+    },
+    {
+      "id": "2329023",
+      "typeId": "291b03",
+      "typeName": "转角床头柜衣柜-01-企业库-下架",
+      "name": "Y4060-L02转角床头柜衣柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810804033562026-6-10-16-33-23-solution-patched.json"
+    },
+    {
+      "id": "2378912",
+      "typeId": "291b04",
+      "typeName": "转角衣柜",
+      "name": "ZY-L07转角带顶柜组合衣柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810797389442026-6-10-16-22-18-solution-patched.json"
+    },
+    {
+      "id": "2329024",
+      "typeId": "291c",
+      "typeName": "榻榻米床头书桌柜",
+      "name": "Z3560-E01榻榻米床头书柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810804074992026-6-10-16-33-27-solution-patched.json"
+    },
+    {
+      "id": "2329659",
+      "typeId": "291c02",
+      "typeName": "书桌柜-01-企业库-下架",
+      "name": "Z3560-E02书桌柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810803768372026-6-10-16-32-56-solution-patched.json"
+    },
+    {
+      "id": "2329052",
+      "typeId": "291c03",
+      "typeName": "书桌柜",
+      "name": "Z3560-L01书桌柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810803776292026-6-10-16-32-57-solution-patched.json"
+    },
+    {
+      "id": "2329026",
+      "typeId": "291c04",
+      "typeName": "书桌柜-03-企业库-下架",
+      "name": "Z3560-L02书桌柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810804102862026-6-10-16-33-30-solution-patched.json"
+    },
+    {
+      "id": "2418761",
+      "typeId": "291c05",
+      "typeName": "梳妆台3",
+      "name": "Z3560-L01妆台单柜_3V",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810765136802026-6-10-15-28-33-solution-patched.json"
+    },
+    {
+      "id": "2329029",
+      "typeId": "291c06",
+      "typeName": "悬浮书桌-01-企业库-下架",
+      "name": "Z3560-A02悬浮书桌",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810803800972026-6-10-16-32-59-solution-patched.json"
+    },
+    {
+      "id": "2323144",
+      "typeId": "291d",
+      "typeName": "榻榻米",
+      "name": "T2065-A02双排榻榻米",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810804637612026-6-10-16-34-23-solution-patched.json"
+    },
+    {
+      "id": "2328617",
+      "typeId": "291d02",
+      "typeName": "双踏步楼梯-01-企业库-下架",
+      "name": "T4060-A01踏步",
+      "url": "https://file.ljcdn.com/bim-oss/20260723/17847885077532026-7-23-14-35-07-solution.json"
+    },
+    {
+      "id": "2347472",
+      "typeId": "291d03",
+      "typeName": "半高床",
+      "name": "T9012-A01半高床",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810803206002026-6-10-16-32-00-solution-patched.json"
+    },
+    {
+      "id": "2328618",
+      "typeId": "291d04",
+      "typeName": "三踏步",
+      "name": "T6080-A02踏步",
+      "url": "https://file.ljcdn.com/bim-oss/20260723/17847891578872026-7-23-14-45-57-solution.json"
+    },
+    {
+      "id": "2372383",
+      "typeId": "20f5",
+      "typeName": "浴室柜镜柜",
+      "name": "TA 浴室柜_吊柜_02_YM无限制",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810798527862026-6-10-16-24-12-solution-patched.json"
+    },
+    {
+      "id": "2372285",
+      "typeId": "20f7",
+      "typeName": "转角书桌衣柜",
+      "name": "Y4060-L01转角书桌衣柜_无限制",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810798573542026-6-10-16-24-17-solution-patched.json"
+    },
+    {
+      "id": "2372286",
+      "typeId": "20f8",
+      "typeName": "转角床头柜衣柜",
+      "name": "Y4060-L01转角床头衣柜 无限制",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810798555452026-6-10-16-24-15-solution-patched.json"
+    },
+    {
+      "id": "2379839",
+      "typeId": "291603",
+      "typeName": "收纳800库",
+      "name": "X80-A01_800库",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810797027062026-6-10-16-21-42-solution-patched.json"
+    },
+    {
+      "id": "2381567",
+      "typeId": "291702",
+      "typeName": "家政水槽柜",
+      "name": "ZK-A02一字家政柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810795593562026-6-10-16-19-19-solution-patched.json"
+    },
+    {
+      "id": "2380648",
+      "typeId": "291802",
+      "typeName": "圆弧柜",
+      "name": "G2060-A01圆弧功能柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810796140812026-6-10-16-20-13-solution-patched.json"
+    },
+    {
+      "id": "2380724",
+      "typeId": "291803",
+      "typeName": "斜切柜",
+      "name": "G2060-A02斜切开放功能柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810796011472026-6-10-16-20-00-solution-patched.json"
+    },
+    {
+      "id": "2381559",
+      "typeId": "291a02",
+      "typeName": "电视柜",
+      "name": "ZK-A01一字客厅柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810795416582026-6-10-16-19-01-solution-patched.json"
+    },
+    {
+      "id": "2364640",
+      "typeId": "291a02",
+      "typeName": "电视柜",
+      "name": "ZK-A02一字客厅柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810795489522026-6-10-16-19-08-solution-patched.json"
+    },
+    {
+      "id": "2364639",
+      "typeId": "291a02",
+      "typeName": "电视柜",
+      "name": "ZK-A03一字客厅柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810795508932026-6-10-16-19-10-solution-patched.json"
+    },
+    {
+      "id": "2381560",
+      "typeId": "291a02",
+      "typeName": "电视柜",
+      "name": "ZK-A04一字客厅柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810795571032026-6-10-16-19-16-solution-patched.json"
+    },
+    {
+      "id": "2364637",
+      "typeId": "291a02",
+      "typeName": "电视柜",
+      "name": "ZK-A05一字客厅柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810791842862026-6-10-16-13-04-solution-patched.json"
+    },
+    {
+      "id": "2378902",
+      "typeId": "291b06",
+      "typeName": "L型书桌衣柜",
+      "name": "ZY-L05转角书桌带顶柜组合衣柜_TA",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810791131862026-6-10-16-11-52-solution-patched.json"
+    },
+    {
+      "id": "2378903",
+      "typeId": "291b06",
+      "typeName": "L型书桌衣柜",
+      "name": "ZY-L06转角书桌带侧边柜顶柜组_TA",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810791156952026-6-10-16-11-55-solution-patched.json"
+    },
+    {
+      "id": "2385837",
+      "typeId": "291b06",
+      "typeName": "L型书桌衣柜",
+      "name": "ZY-L11转角书桌柜免拉组合衣柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810791520952026-6-10-16-12-31-solution-patched.json"
+    },
+    {
+      "id": "2385838",
+      "typeId": "291b06",
+      "typeName": "L型书桌衣柜",
+      "name": "ZY-L12转角书桌柜带顶柜免拉组合衣柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810791508972026-6-10-16-12-30-solution-patched.json"
+    },
+    {
+      "id": "2385839",
+      "typeId": "291b06",
+      "typeName": "L型书桌衣柜",
+      "name": "ZY-L13转角书桌柜带侧柜免拉组合衣柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810791477462026-6-10-16-12-27-solution-patched.json"
+    },
+    {
+      "id": "2385840",
+      "typeId": "291b06",
+      "typeName": "L型书桌衣柜",
+      "name": "ZY-L14转角书桌柜带侧柜顶柜免拉组合",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810791423062026-6-10-16-12-22-solution-patched.json"
+    },
+    {
+      "id": "2385841",
+      "typeId": "291b07",
+      "typeName": "L型床头柜衣柜",
+      "name": "ZY-L15转角书桌柜带侧柜顶柜免拉组合",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810791405332026-6-10-16-12-20-solution-patched.json"
+    },
+    {
+      "id": "2385842",
+      "typeId": "291b07",
+      "typeName": "L型床头柜衣柜",
+      "name": "ZY-L16转角书桌柜带侧柜顶柜免拉组合",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810791392872026-6-10-16-12-18-solution-patched.json"
+    },
+    {
+      "id": "2385827",
+      "typeId": "291b07",
+      "typeName": "L型床头柜衣柜",
+      "name": "ZY-L07转角床头柜组合衣柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810791858152026-6-10-16-13-05-solution-patched.json"
+    },
+    {
+      "id": "2385828",
+      "typeId": "291b07",
+      "typeName": "L型床头柜衣柜",
+      "name": "ZY-L08转角床头柜带顶柜组合衣柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810791829402026-6-10-16-13-02-solution-patched.json"
+    },
+    {
+      "id": "2385830",
+      "typeId": "291b07",
+      "typeName": "L型床头柜衣柜",
+      "name": "ZY-L10转角床头柜带侧边柜顶柜组合衣",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810791784852026-6-10-16-12-58-solution-patched.json"
+    },
+    {
+      "id": "2385829",
+      "typeId": "291b07",
+      "typeName": "L型床头柜衣柜",
+      "name": "ZY-L09转角床头柜带侧边柜组合衣柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810791801302026-6-10-16-12-59-solution-patched.json"
+    },
+    {
+      "id": "2385843",
+      "typeId": "291c08",
+      "typeName": "一字型书柜",
+      "name": "ZZ-A03一字组合书柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810791366142026-6-10-16-12-16-solution-patched.json"
+    },
+    {
+      "id": "2364636",
+      "typeId": "291c08",
+      "typeName": "一字型书柜",
+      "name": "ZZ-A04一字组合书柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810791815322026-6-10-16-13-01-solution-patched.json"
+    },
+    {
+      "id": "2364633",
+      "typeId": "291c0a",
+      "typeName": "一字型书桌柜",
+      "name": "ZZ-A01一字组合书桌柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810791493322026-6-10-16-12-29-solution-patched.json"
+    },
+    {
+      "id": "2364634",
+      "typeId": "291c0a",
+      "typeName": "一字型书桌柜",
+      "name": "ZZ-A02一字组合书桌柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810791343852026-6-10-16-12-14-solution-patched.json"
+    },
+    {
+      "id": "2364635",
+      "typeId": "291c09",
+      "typeName": "一字型书桌",
+      "name": "Z3560-A01悬浮书桌",
+      "url": "https://file.ljcdn.com/bim-oss/20260611/17811751151072026-6-11-18-51-52-solution.json"
+    },
+    {
+      "id": "2379294",
+      "typeId": "291c09",
+      "typeName": "一字型书桌",
+      "name": "Z3560-A02单边斗柜书桌",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810797149082026-6-10-16-21-54-solution-patched.json"
+    },
+    {
+      "id": "2379828",
+      "typeId": "291c09",
+      "typeName": "一字型书桌",
+      "name": "Z3560-A03双边斗柜书桌",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810796989522026-6-10-16-21-38-solution-patched.json"
+    },
+    {
+      "id": "2379836",
+      "typeId": "291c0b",
+      "typeName": "L型转角书桌",
+      "name": "Z3560-L01L型转角书桌",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810796477602026-6-10-16-20-47-solution-patched.json"
+    },
+    {
+      "id": "2406313",
+      "typeId": "1401",
+      "typeName": "标准窗 ",
+      "name": "标准窗",
+      "url": "https://file.ljcdn.com/bim-oss/20260709/17835810149992026-7-9-15-10-14-solution.json"
+    },
+    {
+      "id": "2406314",
+      "typeId": "1407",
+      "typeName": "转角窗",
+      "name": "BIM转角窗",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810837861562026-6-10-17-29-46-solution-patched.json"
+    },
+    {
+      "id": "2406315",
+      "typeId": "1403",
+      "typeName": "标准飘窗",
+      "name": "BIM梯形飘窗",
+      "url": "https://file.ljcdn.com/bim-oss/20260625/17823763370332026-6-25-16-32-15-solution.json"
+    },
+    {
+      "id": "2406316",
+      "typeId": "1405",
+      "typeName": "弧形飘窗",
+      "name": "BIM弧形飘窗",
+      "url": "https://file.ljcdn.com/bim-oss/20260625/17823830677452026-6-25-18-24-27-solution.json"
+    },
+    {
+      "id": "2423932",
+      "typeId": "140c",
+      "typeName": "弧形窗",
+      "name": "BIM弧形窗-新版",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810791748252026-6-10-16-12-54-solution-patched.json"
+    },
+    {
+      "id": "2406317",
+      "typeId": "1406",
+      "typeName": "转角飘窗",
+      "name": "BIM转角飘窗",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810837843212026-6-10-17-29-44-solution-patched.json"
+    },
+    {
+      "id": "2406318",
+      "typeId": "1408",
+      "typeName": "U形窗",
+      "name": "BIMU形窗",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810813657022026-6-10-16-49-25-solution-patched.json"
+    },
+    {
+      "id": "2405540",
+      "typeId": "1312",
+      "typeName": "单扇暗推拉门",
+      "name": "推拉门_内嵌式_单开",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810786771842026-6-10-16-04-36-solution-patched.json"
+    },
+    {
+      "id": "2405539",
+      "typeId": "131202",
+      "typeName": "对拉暗推拉门",
+      "name": "推拉门_内嵌式_对开",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810786346152026-6-10-16-03-54-solution-patched.json"
+    },
+    {
+      "id": "2406740",
+      "typeId": "2279",
+      "typeName": "适老扶手",
+      "name": "适老扶手_一字型扶手",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810786555682026-6-10-16-04-15-solution-patched.json"
+    },
+    {
+      "id": "2406741",
+      "typeId": "227902",
+      "typeName": "适老扶手2",
+      "name": "适老扶手_L型扶手",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810786336732026-6-10-16-03-53-solution-patched.json"
+    },
+    {
+      "id": "2406728",
+      "typeId": "225d02",
+      "typeName": "一字淋浴房2",
+      "name": "方形淋浴房_一字型推拉门_02",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810787809862026-6-10-16-06-20-solution-patched.json"
+    },
+    {
+      "id": "2412393",
+      "typeId": "1313",
+      "typeName": "L型推拉门",
+      "name": "转角推拉门_内嵌式_3",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810772933562026-6-10-15-41-33-solution-patched.json"
+    },
+    {
+      "id": "2413520",
+      "typeId": "204a",
+      "typeName": "储物柜",
+      "name": "常用储物柜_TA",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810773083702026-6-10-15-41-48-solution-patched.json"
+    },
+    {
+      "id": "2312593",
+      "typeId": "204b",
+      "typeName": "宠物柜",
+      "name": "TA_石景山店_奶油_宠物柜",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810805096352026-6-10-16-35-09-solution-patched.json"
+    },
+    {
+      "id": "1299917",
+      "typeId": "20ea",
+      "typeName": "飘窗柜",
+      "name": "TA_飘窗柜_001",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810823765232026-6-10-17-06-16-solution-patched.json"
+    },
+    {
+      "id": "2421832",
+      "typeId": "20eb",
+      "typeName": "单侧切角浴室柜",
+      "name": "浴室柜_折角_1",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810763644622026-6-10-15-26-04-solution-patched.json"
+    },
+    {
+      "id": "2421833",
+      "typeId": "20eb02",
+      "typeName": "双侧切角浴室柜",
+      "name": "浴室柜_折角_2",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810763623192026-6-10-15-26-02-solution-patched.json"
+    },
+    {
+      "id": "2421834",
+      "typeId": "20eb03",
+      "typeName": "单侧双切角浴室柜",
+      "name": "浴室柜_折角_3",
+      "url": "https://file.ljcdn.com/bim-oss/20260610/17810763603372026-6-10-15-26-00-solution-patched.json"
+    },
+    {
+      "id": "2475759",
+      "typeId": "140e",
+      "typeName": "一字型栏杆",
+      "name": "TA_一字形栏杆-V2",
+      "url": "https://file.ljcdn.com/bim-oss/20260623/17822087840052026-6-23-17-59-44-solution.json"
+    },
+    {
+      "id": "2476012",
+      "typeId": "140e02",
+      "typeName": "弧形栏杆",
+      "name": "TA_弧形栏杆-V2-test",
+      "url": "https://file.ljcdn.com/bim-oss/20260624/17822945198702026-6-24-17-48-40-solution.json"
+    },
+    {
+      "id": "2476244",
+      "typeId": "140f",
+      "typeName": "门联窗",
+      "name": "门联窗-V2",
+      "url": "https://file.ljcdn.com/bim-oss/20260626/17824580127202026-6-26-15-13-33-solution.json"
+    }
+  ],
+  "errors": [],
+  "total": 620
+}

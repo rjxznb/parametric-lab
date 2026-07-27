@@ -1,0 +1,14 @@
+{
+  "name": "parametric-lab-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "fzstd": "^0.1.1"
+  }
+}

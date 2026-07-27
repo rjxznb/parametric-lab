@@ -1,0 +1,10 @@
+{
+  "name": "parametric-lab",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "cd frontend && npm run dev",
+    "backend": "cd backend && npm start",
+    "install:all": "cd backend && npm install && cd ../frontend && npm install"
+  }
+}

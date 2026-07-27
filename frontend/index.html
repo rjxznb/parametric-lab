@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>参数化建模验证平台</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif; background: #0f1117; color: #e0e0e0; height: 100vh; display: flex; flex-direction: column; overflow: hidden; }
+
+    header { padding: 12px 20px; background: #1a1d27; border-bottom: 1px solid #2d3148; display: flex; align-items: center; gap: 16px; flex-shrink: 0; }
+    header h1 { font-size: 15px; font-weight: 600; color: #fff; }
+    header .tag { font-size: 11px; background: #2563eb22; color: #60a5fa; border: 1px solid #2563eb44; border-radius: 4px; padding: 2px 8px; }
+
+    .main { display: flex; flex: 1; overflow: hidden; }
+
+    .sidebar { width: 320px; flex-shrink: 0; background: #1a1d27; border-right: 1px solid #2d3148; display: flex; flex-direction: column; overflow: hidden; }
+
+    .section { padding: 14px 16px; border-bottom: 1px solid #2d3148; flex-shrink: 0; }
+    .section-title { font-size: 11px; font-weight: 600; color: #6b7280; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 10px; }
+
+    /* File upload */
+    .file-upload-area { position: relative; }
+    .file-upload-area input[type="file"] { position: absolute; inset: 0; opacity: 0; cursor: pointer; width: 100%; height: 100%; }
+    .file-drop-target {
+      border: 1.5px dashed #2d3148; border-radius: 6px; padding: 10px 12px;
+      display: flex; align-items: center; gap: 10px; cursor: pointer;
+      transition: border-color 0.15s, background 0.15s;
+    }
+    .file-drop-target:hover { border-color: #3b82f6; background: #1e2a3f22; }
+    .file-drop-target.loaded { border-color: #10b981; border-style: solid; }
+    .file-drop-target .icon { font-size: 20px; flex-shrink: 0; }
+    .file-drop-target .text { font-size: 12px; min-width: 0; }
+    .file-drop-target .text .hint { color: #4b5563; font-size: 11px; margin-top: 2px; }
+    .file-drop-target .text .filename { color: #34d399; font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 180px; }
+
+    /* Progress */
+    .progress-wrap { margin-top: 8px; display: none; }
+    .progress-wrap.visible { display: block; }
+    .progress-bar { background: #1f2937; border-radius: 4px; height: 6px; overflow: hidden; }
+    .progress-fill { height: 100%; background: #3b82f6; border-radius: 4px; width: 0%; transition: width 0.2s; }
+    .progress-text { font-size: 11px; color: #6b7280; margin-top: 4px; text-align: right; }
+
+    .btn { display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; border-radius: 6px; border: none; cursor: pointer; font-size: 13px; font-weight: 500; transition: all 0.15s; }
+    .btn-primary { background: #2563eb; color: white; width: 100%; justify-content: center; margin-top: 8px; }
+    .btn-primary:hover:not(:disabled) { background: #1d4ed8; }
+    .btn-primary:disabled { opacity: 0.5; cursor: not-allowed; }
+
+    .status-bar { font-size: 12px; color: #6b7280; margin-top: 8px; min-height: 18px; line-height: 1.4; }
+    .status-bar.loading { color: #60a5fa; }
+    .status-bar.error { color: #f87171; }
+    .status-bar.success { color: #34d399; }
+
+    .model-list-wrap { flex: 1; overflow-y: auto; padding: 10px 12px; min-height: 0; }
+    .model-list { display: flex; flex-direction: column; gap: 6px; }
+    .model-item { background: #0f1117; border: 1px solid #2d3148; border-radius: 6px; padding: 8px 10px; cursor: pointer; transition: border-color 0.15s; }
+    .model-item:hover, .model-item.active { border-color: #3b82f6; background: #1e2a3f; }
+    .model-item .name { font-size: 12px; color: #e0e0e0; font-weight: 500; }
+    .model-item .info { font-size: 11px; color: #6b7280; margin-top: 2px; }
+    .model-item .badges { display: flex; gap: 4px; margin-top: 4px; flex-wrap: wrap; }
+    .badge { display: inline-block; font-size: 10px; padding: 1px 6px; border-radius: 3px; }
+    .badge-parametric { background: #3b82f622; color: #60a5fa; border: 1px solid #3b82f644; }
+    .badge-res { background: #7c3aed22; color: #a78bfa; border: 1px solid #7c3aed44; }
+
+    .log-wrap { flex-shrink: 0; padding: 10px 12px; border-top: 1px solid #2d3148; }
+    .log-title { font-size: 11px; font-weight: 600; color: #6b7280; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 6px; }
+    .log { background: #0a0c12; border: 1px solid #1e2030; border-radius: 6px; padding: 8px 10px; font-family: 'Cascadia Code', 'Fira Code', monospace; font-size: 11px; height: 130px; overflow-y: auto; }
+    .log p { color: #4b5563; margin-bottom: 1px; white-space: pre-wrap; word-break: break-all; }
+    .log p.info { color: #60a5fa; }
+    .log p.success { color: #34d399; }
+    .log p.error { color: #f87171; }
+    .log p.warn { color: #fbbf24; }
+
+    .canvas-area { flex: 1; position: relative; overflow: hidden; }
+    #canvas { width: 100%; height: 100%; display: block; }
+
+    .canvas-overlay { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; pointer-events: none; }
+    .empty-state { text-align: center; color: #374151; }
+    .empty-state .icon { font-size: 48px; margin-bottom: 12px; }
+    .empty-state p { font-size: 14px; }
+
+    .toolbar { position: absolute; top: 12px; right: 12px; display: flex; gap: 6px; }
+    .toolbar .btn { padding: 6px 12px; font-size: 12px; background: #1a1d2799; backdrop-filter: blur(4px); border: 1px solid #2d3148; color: #9ca3af; }
+    .toolbar .btn:hover { color: #fff; background: #1f2937bb; }
+
+    /* Parameter editor panel ───────────────────────────────────────────────── */
+    .param-panel {
+      position: absolute; top: 0; right: 0; bottom: 0;
+      width: 280px;
+      background: #1a1d27;
+      border-left: 1px solid #2d3148;
+      display: flex; flex-direction: column;
+      transform: translateX(100%);
+      transition: transform 0.22s cubic-bezier(0.4,0,0.2,1);
+      z-index: 10;
+      pointer-events: none;
+    }
+    .param-panel.open { transform: translateX(0); pointer-events: auto; }
+
+    .param-panel-header {
+      padding: 14px 16px 10px;
+      border-bottom: 1px solid #2d3148;
+      flex-shrink: 0;
+    }
+    .param-panel-header h3 { font-size: 13px; font-weight: 600; color: #fff; }
+    .param-panel-header .subtitle { font-size: 11px; color: #6b7280; margin-top: 2px; }
+
+    .param-list {
+      flex: 1; overflow-y: auto; padding: 10px 12px; display: flex; flex-direction: column; gap: 10px;
+    }
+    .param-item { display: flex; flex-direction: column; gap: 4px; }
+    .param-label {
+      font-size: 11px; color: #9ca3af; font-weight: 500;
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .param-default { font-size: 10px; color: #4b5563; }
+    .param-input {
+      background: #0f1117; border: 1px solid #2d3148; border-radius: 5px;
+      padding: 6px 8px; color: #e0e0e0; font-size: 12px; width: 100%;
+      font-family: inherit; transition: border-color 0.15s;
+    }
+    .param-input:focus { outline: none; border-color: #3b82f6; }
+    .param-input.modified { border-color: #f59e0b; }
+
+    .param-chips { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 2px; }
+    .param-chip {
+      font-size: 10px; padding: 2px 7px; border-radius: 3px;
+      border: 1px solid #2d3148; color: #6b7280; background: #0f1117;
+      cursor: pointer; transition: all 0.12s;
+    }
+    .param-chip:hover { border-color: #3b82f6; color: #60a5fa; }
+    .param-chip.active { border-color: #3b82f6; color: #60a5fa; background: #1e3a5f33; }
+
+    .param-panel-footer {
+      padding: 12px 12px; border-top: 1px solid #2d3148; display: flex; gap: 8px; flex-shrink: 0;
+    }
+    .btn-confirm { background: #2563eb; color: #fff; flex: 1; }
+    .btn-confirm:hover { background: #1d4ed8; }
+    .btn-skip { background: #1f2937; color: #9ca3af; border: 1px solid #374151; flex-shrink: 0; }
+    .btn-skip:hover { color: #e0e0e0; }
+    .btn-close-panel {
+      position: absolute; top: 10px; right: 10px;
+      background: none; border: none; cursor: pointer; color: #6b7280;
+      font-size: 16px; line-height: 1; padding: 4px;
+    }
+    .btn-close-panel:hover { color: #e0e0e0; }
+
+    /* Step badge */
+    .step-label { display: inline-flex; align-items: center; justify-content: center; width: 18px; height: 18px; border-radius: 50%; background: #374151; color: #9ca3af; font-size: 10px; font-weight: 700; margin-right: 6px; flex-shrink: 0; }
+    .section-title-row { display: flex; align-items: center; margin-bottom: 10px; }
+    .section-title-row .section-title { margin-bottom: 0; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>参数化建模验证平台</h1>
+    <span class="tag">Preview</span>
+  </header>
+
+  <div class="main">
+    <div class="sidebar">
+
+      <!-- Step 1: CAD JSON -->
+      <div class="section">
+        <div class="section-title-row">
+          <span class="step-label">1</span>
+          <div class="section-title">CAD JSON 文件</div>
+        </div>
+        <div class="file-upload-area">
+          <input type="file" id="cadFile" accept=".json" />
+          <div class="file-drop-target" id="cadDropTarget">
+            <div class="icon">📄</div>
+            <div class="text">
+              <div id="cadFileName">点击选择 CAD JSON 文件</div>
+              <div class="hint">包含 soft_list 的 CAD 导出 JSON</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Step 2: Template JSON -->
+      <div class="section">
+        <div class="section-title-row">
+          <span class="step-label">2</span>
+          <div class="section-title">Template JSON 文件</div>
+        </div>
+        <div class="file-upload-area">
+          <input type="file" id="templateFile" accept=".json" />
+          <div class="file-drop-target" id="templateDropTarget">
+            <div class="icon">🗂️</div>
+            <div class="text">
+              <div id="templateFileName">点击选择 Template JSON 文件</div>
+              <div class="hint">AllItemInfo TypeId → ResId 映射表</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Step 3A: Full Parse (CAD mode) -->
+      <div class="section">
+        <div class="section-title-row">
+          <span class="step-label">3</span>
+          <div class="section-title">解析并获取模型</div>
+        </div>
+        <button class="btn btn-primary" id="btnParse" disabled>
+          <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          开始解析
+        </button>
+        <div class="progress-wrap" id="progressWrap">
+          <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+          <div class="progress-text" id="progressText">0 / 0</div>
+        </div>
+        <div class="status-bar" id="status">请先上传两个文件</div>
+      </div>
+
+      <!-- Step 3B: Quick TypeId Entry -->
+      <div class="section" style="border-top: 1px solid #374151; margin-top: 4px;">
+        <div class="section-title" style="color: #9ca3af; display: flex; align-items: center; gap: 6px;">
+          <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+          快捷入口：直接输入 TypeId
+        </div>
+        <input type="text" id="typeIdInput" placeholder="例如: 20cb, 206b, 203a..."
+          style="width: 100%; background: #0f1117; border: 1px solid #2d3148; border-radius: 6px; padding: 8px 10px; color: #e0e0e0; font-size: 12px; font-family: monospace;" />
+        <button class="btn btn-primary" id="btnRenderTypeId" disabled>
+          <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          渲染 TypeId
+        </button>
+        <div class="status-bar" id="statusTypeId">需要先加载 Template JSON</div>
+      </div>
+
+      <!-- Model list -->
+      <div class="section-title-row" style="padding: 10px 16px 0; flex-shrink:0">
+        <span class="step-label">4</span>
+        <div class="section-title">参数化模型列表</div>
+      </div>
+      <div class="model-list-wrap">
+        <div class="model-list" id="modelList">
+          <p style="font-size:12px;color:#4b5563">解析后显示可渲染的参数化模型</p>
+        </div>
+      </div>
+
+      <!-- Log -->
+      <div class="log-wrap">
+        <div class="log-title">日志</div>
+        <div class="log" id="log"><p class="info">等待操作...</p></div>
+      </div>
+    </div>
+
+    <div class="canvas-area">
+      <canvas id="canvas"></canvas>
+      <div class="canvas-overlay" id="overlay">
+        <div class="empty-state">
+          <div class="icon">🧊</div>
+          <p>从左侧选择参数化模型后渲染</p>
+        </div>
+      </div>
+      <div class="toolbar">
+        <button class="btn" id="btnResetCamera">重置视角</button>
+        <button class="btn" id="btnWireframe">线框</button>
+      </div>
+
+      <!-- Parameter editor panel (slides in from right) -->
+      <div class="param-panel" id="paramPanel">
+        <div class="param-panel-header">
+          <h3>参数设置</h3>
+          <div class="subtitle" id="paramPanelSubtitle">修改后点击渲染</div>
+          <button class="btn-close-panel" id="btnClosePanel" title="关闭">✕</button>
+        </div>
+        <div class="param-list" id="paramList"></div>
+        <div class="param-panel-footer">
+          <button class="btn btn-confirm" id="btnConfirmParams">渲染</button>
+          <button class="btn btn-skip" id="btnSkipParams">默认值</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
