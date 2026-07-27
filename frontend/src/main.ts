@@ -280,10 +280,17 @@ function renderItemList(items: ParametricItem[]) {
 /** Current resolve callback while the panel is open */
 let _paramResolve: ((params: Array<{name: string; value: any}> | null) => void) | null = null;
 
+// Persistent state for the current parametric model (survives across renders)
+let _currentParamUrl: string | null = null;
+let _currentParamLabel: string | null = null;
+let _currentSolutionParams: SolutionParameter[] = [];
+let _currentValues: Map<string, any> = new Map();
+
 /**
  * Shows the parameter editor and returns a Promise.
- * Resolves with the edited [{name, value}] array on "渲染",
+ * Resolves with the edited [{name, value}] array on first "渲染",
  * or null on "默认值" / close.
+ * Panel stays open after rendering so the user can tweak and re-render.
  */
 function openParamEditor(
   params: SolutionParameter[],
@@ -292,11 +299,12 @@ function openParamEditor(
   // Cancel any previous pending editor
   _paramResolve?.(null);
 
+  _currentSolutionParams = params;
+  _currentParamLabel = label;
+  _currentValues = new Map<string, any>(params.map(p => [p.name, p.value]));
+
   paramPanelSubtitle.textContent = label;
   paramList.innerHTML = '';
-
-  // Track current values
-  const current = new Map<string, any>(params.map(p => [p.name, p.value]));
 
   for (const param of params) {
     const item = document.createElement('div');
@@ -316,7 +324,7 @@ function openParamEditor(
     input.addEventListener('input', () => {
       const raw = input.value.trim();
       const v = param.type === 'NUMBER' ? Number(raw) : raw;
-      current.set(param.name, v);
+      _currentValues.set(param.name, v);
       input.classList.toggle('modified', raw !== input.dataset.defaultValue);
       // Sync active chip
       chips.querySelectorAll('.param-chip').forEach(c => {
@@ -337,7 +345,7 @@ function openParamEditor(
       chip.addEventListener('click', () => {
         const v = param.type === 'NUMBER' ? Number(opt.value) : String(opt.value);
         input.value = String(opt.value);
-        current.set(param.name, v);
+        _currentValues.set(param.name, v);
         input.classList.toggle('modified', String(opt.value) !== input.dataset.defaultValue);
         chips.querySelectorAll('.param-chip').forEach(c => c.classList.remove('active'));
         chip.classList.add('active');
@@ -352,61 +360,72 @@ function openParamEditor(
   }
 
   paramPanel.classList.add('open');
+  // Ensure the confirm button shows "渲染" for the first render
+  btnConfirmParams.textContent = '渲染';
+  updateConfirmButtonState();
 
   return new Promise(resolve => {
-    _paramResolve = resolve;
-
-    const cleanup = () => {
+    const closePanel = () => {
       btnConfirmParams.onclick = null;
       btnSkipParams.onclick    = null;
       btnClosePanel.onclick    = null;
       _paramResolve = null;
+      _currentParamUrl = null;
+      _currentParamLabel = null;
+      _currentSolutionParams = [];
+      _currentValues.clear();
       paramPanel.classList.remove('open');
     };
 
+    _paramResolve = resolve;
+
     btnConfirmParams.onclick = () => {
-      cleanup();
-      resolve(params.map(p => ({ name: p.name, value: current.get(p.name) ?? p.value })));
+      const edited = _currentSolutionParams.map(p => ({
+        name: p.name,
+        value: _currentValues.get(p.name) ?? p.value,
+      }));
+      // First render: resolve the promise so renderParametricUrl proceeds
+      resolve(edited);
+      // After first render, switch the button to re-render mode
+      btnConfirmParams.textContent = '重新渲染';
+      btnConfirmParams.className = 'btn btn-confirm';
+      btnConfirmParams.onclick = () => {
+        // Subsequent renders: directly trigger re-render
+        if (_currentParamUrl) {
+          const params = _currentSolutionParams.map(p => ({
+            name: p.name,
+            value: _currentValues.get(p.name) ?? p.value,
+          }));
+          log('重新渲染...', 'info');
+          doRenderModel(_currentParamUrl, _currentParamLabel!, params);
+        }
+      };
+      updateConfirmButtonState();
     };
-    btnSkipParams.onclick = () => { cleanup(); resolve(null); };
-    btnClosePanel.onclick = () => { cleanup(); resolve(null); };
+
+    btnSkipParams.onclick = () => { closePanel(); resolve(null); };
+    btnClosePanel.onclick = () => { closePanel(); resolve(null); };
   });
 }
 
+/** Enable/disable the confirm button based on whether there are any params to render */
+function updateConfirmButtonState() {
+  btnConfirmParams.disabled = _currentSolutionParams.length === 0;
+}
+
 // ── Fetch OBJ and render ──────────────────────────────────────────────────────
-async function renderParametricUrl(url: string, label: string) {
-  setStatus(`加载参数: ${label}...`, 'loading');
-  log(`▶ ${label}`);
 
-  // Step 1: fetch solution.json parameters and let user edit them
-  let editedParams: Array<{name: string; value: any}> | null = null;
-  try {
-    const solutionParams = await fetchSolutionParams(url);
-    if (solutionParams.length > 0) {
-      log(`参数 ${solutionParams.length} 个，等待确认...`, 'info');
-      editedParams = await openParamEditor(solutionParams, label);
-      if (editedParams) {
-        const changed = editedParams.filter((p, i) => p.value !== solutionParams[i]?.value);
-        log(changed.length > 0
-          ? `参数已修改: ${changed.map(p => `${p.name}=${p.value}`).join(', ')}`
-          : '参数未修改，使用默认值',
-          'info');
-      } else {
-        log('使用默认参数渲染', 'info');
-      }
-    } else {
-      log('此模型无可编辑参数，直接渲染', 'info');
-    }
-  } catch (err: any) {
-    log(`获取参数失败 (${err.message})，直接渲染`, 'warn');
-  }
-
-  // Step 2: POST to modelUrlToObj (with or without modified parameters)
+/** Core render function: fetches model with (optional) parameters and loads into viewer */
+async function doRenderModel(
+  url: string,
+  label: string,
+  editedParams?: Array<{name: string; value: any}>
+) {
   setStatus(`调用 modelUrlToObj: ${label}...`, 'loading');
   log(`  URL: ${url.substring(0, 80)}...`);
 
   try {
-    const result = await fetchModelObj(url, editedParams ?? undefined);
+    const result = await fetchModelObj(url, editedParams);
 
     // ── 解压后文件列表（始终输出）──────────────────────────────────────────
     const allFiles = Object.entries(result.files);
@@ -444,6 +463,46 @@ async function renderParametricUrl(url: string, label: string) {
     log('错误: ' + err.message, 'error');
     console.error(err);
   }
+}
+
+async function renderParametricUrl(url: string, label: string) {
+  setStatus(`加载参数: ${label}...`, 'loading');
+  log(`▶ ${label}`);
+
+  // Store for re-render via panel button
+  _currentParamUrl = url;
+  _currentParamLabel = label;
+
+  // Step 1: fetch solution.json parameters and let user edit them
+  let editedParams: Array<{name: string; value: any}> | undefined = undefined;
+  try {
+    const solutionParams = await fetchSolutionParams(url);
+    if (solutionParams.length > 0) {
+      log(`参数 ${solutionParams.length} 个，等待确认...`, 'info');
+      const result = await openParamEditor(solutionParams, label);
+      if (result) {
+        editedParams = result;
+        const changed = result.filter((p, i) => p.value !== solutionParams[i]?.value);
+        log(changed.length > 0
+          ? `参数已修改: ${changed.map(p => `${p.name}=${p.value}`).join(', ')}`
+          : '参数未修改，使用默认值',
+          'info');
+      } else {
+        // User clicked "默认值" or closed → render with defaults, close panel
+        log('使用默认参数渲染', 'info');
+        editedParams = undefined;
+      }
+    } else {
+      log('此模型无可编辑参数，直接渲染', 'info');
+      // Close panel if it was open from a previous model
+      paramPanel.classList.remove('open');
+    }
+  } catch (err: any) {
+    log(`获取参数失败 (${err.message})，直接渲染`, 'warn');
+  }
+
+  // Step 2: POST to modelUrlToObj (with or without modified parameters)
+  await doRenderModel(url, label, editedParams);
 }
 
 async function loadAndShow(objContent: string, name: string) {
